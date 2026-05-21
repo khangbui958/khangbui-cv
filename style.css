@@ -1,0 +1,217 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Poppins', Arial, sans-serif; 
+  background-color: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+
+:root {
+    --primary-color: #0b3c5d;
+    --accent-color: #f2a20c;
+    --light-bg: #f5f7fa;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 30px auto;
+  background: #fff;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  overflow: hidden; 
+}
+
+header {
+  background: var(--primary-color);
+  color: #fff;
+  text-align: center;
+  padding: 20px 10px 10px;
+}
+header h1 {
+  font-size: 2em;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+header p {
+  color: var(--accent-color);
+  font-weight: 500;
+  font-size: 1.1em;
+}
+
+
+.profile-photo {
+    text-align: center;
+    padding: 15px 0 15px; 
+    background: var(--primary-color); 
+    order: -1; 
+}
+.profile-photo img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid var(--accent-color);
+    box-shadow: 0 0 0 6px rgba(242, 162, 12, 0.2); 
+}
+
+main {
+  display: flex;
+  width: 100%;
+}
+
+aside {
+  width: 35%;
+  background: var(--primary-color);
+  color: #fff;
+  padding: 30px 25px;
+}
+aside section {
+    margin-top: 25px; 
+}
+aside h2 {
+  color: var(--accent-color);
+  font-size: 1.1em;
+  margin-bottom: 10px;
+  border-left: 5px solid var(--accent-color);
+  padding-left: 10px;
+}
+aside ul {
+  list-style: none;
+  padding-left: 0; 
+  margin-bottom: 20px;
+}
+aside li {
+  margin-bottom: 8px;
+  padding-left: 10px;
+}
+aside i {
+    margin-right: 8px;
+    color: var(--accent-color);
+}
+/* Skill Bar Styling */
+.skill {
+  margin-bottom: 15px;
+}
+.skill p {
+  font-size: 0.9em;
+  margin-bottom: 3px;
+  font-weight: 500;
+}
+.progress {
+  width: 100%;
+  height: 8px;
+  background: #ffffff33;
+  border-radius: 4px;
+}
+.bar {
+  height: 8px;
+  background: var(--accent-color);
+  border-radius: 4px;
+  transition: width 0.5s ease;
+}
+
+article {
+  width: 65%;
+  padding: 30px 40px;
+}
+article section {
+    margin-bottom: 30px;
+}
+article h2 {
+  color: var(--primary-color);
+  border-left: 6px solid var(--accent-color);
+  padding-left: 10px;
+  margin-bottom: 15px;
+  font-size: 1.4em;
+}
+article h3 {
+  color: var(--accent-color);
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-size: 1.1em;
+}
+article ul {
+  margin-left: 15px;
+  list-style-type: disc;
+}
+.exp {
+  margin-bottom: 20px;
+}
+.exp p em {
+    display: block;
+    font-size: 0.9em;
+    color: #888;
+    margin-bottom: 5px;
+}
+
+#form_lien_he {
+    border-top: 1px dashed #ccc;
+    padding-top: 20px;
+    margin-top: 30px;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  margin-top: 15px;
+}
+label {
+  font-weight: 600;
+  margin-top: 10px;
+}
+input, textarea {
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  margin-top: 5px;
+  font-family: inherit;
+  width: 100%;
+}
+input[type="submit"] {
+  background: var(--primary-color);
+  color: #fff;
+  padding: 12px;
+  margin-top: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 4px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+input[type="submit"]:hover {
+  background: var(--accent-color);
+  color: var(--primary-color);
+}
+
+footer {
+  text-align: center;
+  background: var(--primary-color);
+  color: white;
+  padding: 15px;
+  font-size: 0.9em;
+}
+
+@media (max-width: 768px) {
+  .container, main {
+    flex-direction: column;
+    margin: 0;
+    box-shadow: none;
+    border-radius: 0;
+  }
+  aside, article {
+    width: 100%;
+    padding: 20px;
+  }
+
+  aside {
+      padding-top: 0;
+  }
+  article {
+      padding-top: 30px;
+  }
+  
+}

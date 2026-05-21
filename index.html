@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Cá Nhân - Bùi Tuấn Khang</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    
+  <div class="container">
+    
+    <header>
+      <h1>Bùi Tuấn Khang</h1>
+      <p>Lập trình viên Java & JSP</p>
+    </header>
+
+    <div class="profile-photo">
+        <img src="images/avatar.jpg" alt="Ảnh cá nhân Bùi Tuấn Khang"> 
+    </div>
+
+    <main>
+        
+      <aside>
+        
+        <section id="thong_tin_chung">
+          <h2><i class="fa-solid fa-user"></i> Thông tin chung</h2>
+          <ul>
+            <li><strong>Ngày sinh:</strong> 01/03/2005</li>
+            <li><strong>Địa chỉ:</strong>Hòa Bình, Hải Phòng, Việt Nam</li>
+            <li><strong>Mục tiêu nghề nghiệp:</strong> UX/UI Designer</li>
+          </ul>
+        </section>
+
+        <section id="ky_nang">
+          <h2><i class="fa-solid fa-code"></i> Kỹ năng chuyên môn</h2>
+          
+          <div class="skill">
+            <p>Java</p>
+            <div class="progress"><div class="bar" style="width:90%"></div></div>
+          </div>
+          <div class="skill">
+            <p>HTML / CSS</p>
+            <div class="progress"><div class="bar" style="width:85%"></div></div>
+          </div>
+          <div class="skill">
+            <p>JavaScript</p>
+            <div class="progress"><div class="bar" style="width:80%"></div></div>
+          </div>
+          <div class="skill">
+            <p>MySQL</p>
+            <div class="progress"><div class="bar" style="width:75%"></div></div>
+          </div>
+        </section>
+
+        <section id="lien_he">
+          <h2><i class="fa-solid fa-envelope"></i> Liên hệ</h2>
+          <ul>
+            <li><strong>✉️:</strong> khangbui958@gmail.com</li>
+            <li>✉️: 683102@sv.vnua.edu.vn</li>
+            <li><strong>📞:</strong> 0867619428</li>
+            <li><strong>🔗:</strong> <a href="https://www.linkedin.com/in/khangbui958" target="_blank">www.linkedin.com/in/khangbui958</a></li>
+          </ul>
+        </section>
+        
+      </aside>
+
+      <article>
+          
+        <section id="trinh_do">
+          <h2><i class="fa-solid fa-graduation-cap"></i> Trình độ & Công nghệ</h2>
+          <p><strong>Ngôn ngữ:</strong> Java, HTML, CSS, JavaScript</p>
+          <p><strong>Frameworks:</strong> JSP, Servlets, Spring, MySQL/PostgreSQL</p>
+          <p><strong>Công cụ:</strong> Eclipse, Git, Maven, Gradle</p>
+        </section>
+
+        <section id="bang_cap">
+          <h2><i class="fa-solid fa-certificate"></i> Bằng cấp</h2>
+          <ul>
+
+            <li><strong>Chứng chỉ:</strong> chưa có</li>
+          </ul>
+        </section>
+
+        <section id="kinh_nghiem">
+          <h2><i class="fa-solid fa-briefcase"></i> Kinh nghiệm công việc</h2>
+          <div class="exp">
+            <h3>Đang thử việc</h3>
+            <p><em>2026</em></p>
+            <ul>
+              <li>Nhóm cá nhân</li>
+            </ul>
+          </div>
+        </section>
+
+        <section id="thanh_tich">
+          <h2><i class="fa-solid fa-trophy"></i> Thành tích</h2>
+          <ul>
+            <li>Giải khuyến khích tin học năm cấp 3</li>
+          </ul>
+        </section>
+
+        <section id="form_lien_he">
+          <h2><i class="fa-solid fa-paper-plane"></i> Gửi tin nhắn cho tôi</h2>
+          <form action="submitContact" method="POST">
+            <label for="ten">Tên:</label>
+            <input type="text" id="ten" name="ten" required>
+
+            <label for="dienthoai">Điện thoại:</label>
+            <input type="tel" id="dienthoai" name="dienthoai">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="diachi">Địa chỉ:</label>
+            <input type="text" id="diachi" name="diachi">
+
+            <label for="cauhoi">Câu hỏi/Tin nhắn:</label>
+            <textarea id="cauhoi" name="cauhoi" rows="5" required></textarea>
+
+            <input type="submit" value="Gửi đi">
+          </form>
+        </section>
+        
+      </article>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Bui Tuan Khang. All Rights Reserved.</p>
+    </footer>
+    
+  </div> </body>
+</html>
